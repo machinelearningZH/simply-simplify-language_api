@@ -27,9 +27,6 @@ dependencies = [
 [tool.uv]
 exclude-newer = "7 days"
 
-[tool.hatch]
-version = "0.4.0"
-
 [tool.hatch.build.targets.wheel]
 packages = ["converter", "model", "simplifier"]
 
